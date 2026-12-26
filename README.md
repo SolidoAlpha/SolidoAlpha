@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=180&section=header&text=SolidoAlpha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20of%20Ottas%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Infrastructure&descAlignY=62&descSize=16" width="100%" />
+  <img src="./banner.svg" alt="SolidoAlpha - Full-Stack Developer • Automation • Infrastructure" width="100%" />
 </p>
 
 <p align="center">
