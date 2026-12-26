@@ -18,7 +18,7 @@ I build **custom software, automation systems, AI tooling, and scalable infrastr
 - **Full-Stack, Desktop & Mobile:** Web, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo & Rust
 - **Windows & Enterprise IT:** Custom C# (.NET / WPF / WinForms) and PowerShell tooling for Windows Server, Active Directory, Citrix, Novell & operations
 - **AI, Automation & Bots:** Local AI assistants (Ollama / RAG), Python data & DICOM pipelines, Discord bots, and API integrations
-- **Infrastructure & DevOps:** Linux servers, Docker, Caddy / Nginx reverse proxies, DNS, ZFS storage, and security hardening
+- **Infrastructure & DevOps:** Linux servers, Docker, **VMware** & Proxmox virtualization, Caddy / Nginx reverse proxies, DNS, ZFS storage, and security hardening
 - **Game Servers & Real-Time Systems:** Dedicated multiplayer & tournament server hosting/automation (CS tournament servers, Minecraft, Arma, Terraria, Starbase) and Roblox (Luau) game systems
 
 ---
