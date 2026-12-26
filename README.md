@@ -11,14 +11,14 @@
 
 ---
 
-### Om mig / About Me
+### About Me
 
-Jag utvecklar **skräddarsydda system, automation, AI-verktyg och skalbar infrastruktur** — från idé och arkitektur till driftsatt produktion. Fokus på stabilitet, säkerhet och rena användarupplevelser.
+I build **custom software, automation systems, AI tooling, and scalable infrastructure** — from architecture and rapid prototyping to production deployment. Focused on reliability, security, and clean user experiences.
 
-- **Full-Stack & Appar:** Moderna webb- och skrivbordsappar i TypeScript, React, Next.js, Electron, Expo & Rust
-- **System & Windows-utveckling:** Skräddarsydda verktyg i C# (.NET / WPF) och PowerShell för företagsautomation & drift
-- **AI, Automation & Bottar:** Lokala AI-assistenter, Python-pipelines, Discord-bottar och API-integrationer
-- **Infrastruktur & DevOps:** Linux-servrar, Docker, reverse proxy, DNS, lagringssystem och säkerhetsaudit
+- **Full-Stack & Apps:** Modern web, desktop, and mobile applications with TypeScript, React, Next.js, Electron, Expo & Rust
+- **Windows & Enterprise Tooling:** Custom C# (.NET / WPF) and PowerShell automation for system administration & operations
+- **AI, Automation & Bots:** Local AI assistants, Python data pipelines, Discord bots, and custom API integrations
+- **Infrastructure & DevOps:** Linux servers, Docker, reverse proxies, DNS, storage systems, and security hardening
 
 ---
 
@@ -30,7 +30,7 @@ Jag utvecklar **skräddarsydda system, automation, AI-verktyg och skalbar infras
 
 ---
 
-### GitHub-aktivitet
+### GitHub Activity
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=SolidoAlpha&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
@@ -39,4 +39,4 @@ Jag utvecklar **skräddarsydda system, automation, AI-verktyg och skalbar infras
 
 ---
 
-> *Samtliga kundprojekt och produktionssystem ligger i privata repositories. Hör av dig via [solido@alphas.se](mailto:solido@alphas.se) för demo, arkitekturgenomgång eller uppdrag.*
+> *All client work and production systems are hosted in private repositories. Reach out at [solido@alphas.se](mailto:solido@alphas.se) for architecture reviews, demos, or inquiries.*
