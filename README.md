@@ -15,7 +15,6 @@
 ### Founder & Owner — **Ottas**
 
 - **[Ottas (`ottas.se`)](https://ottas.se) — Autonomous Nordic B2B Intelligence & SaaS Platform:** Real-time monitoring of official Nordic corporate registries (Bolagsverket, PoIT, CVR, Brønnøysundregistrene, Virre/YTJ) with automated data enrichment, filtering, Stripe subscriptions, email/Excel pipelines, and Discord/webhook delivery.
-- **[Ottas Börs (`bors.ottas.se`)](https://bors.ottas.se) — Global Market Intelligence & Quant Engine:** Combines a **Rust (Axum)** web interface, **Python 3.12** backtesting & quantitative analytics (*Alpha Lab*), and a **100% local multi-agent AI swarm (Ollama)** tracking 47+ global instruments.
 
 ---
 
