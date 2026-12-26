@@ -30,16 +30,14 @@
 
 ---
 
-### Production Architecture Blueprint
+### Engineering Footprint
 
-```mermaid
-flowchart LR
-    UI["Web / Desktop / Mobile<br/>(React, Next.js, Electron, Expo)"] --> PROXY["Reverse Proxy & TLS<br/>(Caddy / Nginx + DNS)"]
-    PROXY --> API["Backend & Auth<br/>(Node.js, FastAPI, Rust, OAuth2)"]
-    API --> AI["AI & Automation<br/>(Ollama RAG, Gemini, Whisper, OpenCV)"]
-    API --> DATA["Storage & Queues<br/>(PostgreSQL, SQLite, Redis, ZFS)"]
-    INFRA["Infra & Monitoring<br/>(Docker, Linux, Proxmox, VMware)"] -.-> API
-```
+<p align="left">
+  <img src="https://img.shields.io/badge/Repositories-40%2B%20Projects-2563eb?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Languages-10%2B%20Stacks-0f172a?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Contributions-520%2B%20Commits-10b981?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Delivery-CI%2FCD%20%26%20Docker-0284c7?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
 
 ---
 
