@@ -22,9 +22,9 @@
 
 I build **custom software, automation systems, AI tooling, and scalable infrastructure** — from architecture and rapid prototyping to production deployment. Focused on reliability, security, and clean user experiences.
 
-- **Full-Stack, Desktop & Mobile:** Web, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo, Rust & Go
-- **Windows & Enterprise IT:** Custom C# (.NET / WPF / WinForms) and PowerShell tooling for Windows Server, Active Directory, Citrix, Novell & operations
-- **AI, Media & Automation:** Local AI assistants & multi-agent swarms (Ollama / RAG), speech-to-text (Whisper), computer vision (OpenCV), Python data & medical DICOM pipelines, Playwright browser automation, Discord bots/Embedded Apps & Stripe integrations
+- **Full-Stack, Desktop & Mobile:** Web, digital signage/planning panels, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo (React Native), Rust & Go
+- **Windows & Enterprise IT:** Custom C# (.NET 8 WPF / WinForms), PowerShell, AutoIt & Batch tooling for Windows Server, Active Directory, PDQ Deploy, Citrix, Novell, remote support & display/10-bit calibration
+- **AI, Media & Automation:** Local AI assistants & document search (Ollama / RAG with RBAC & audit logging), speech-to-text (Whisper), computer vision (OpenCV), Python data & medical DICOM pipelines, Playwright/Puppeteer automation, Discord bots & Stripe integrations
 - **Infrastructure & DevOps:** Linux servers, Docker, VMware & Proxmox virtualization, Caddy / Nginx reverse proxies, DNS, ZFS storage, and security hardening
 - **Game Servers & Real-Time Systems:** Real-time WebSocket backends (Socket.IO), dedicated multiplayer & tournament server hosting/automation (CS tournament servers, Minecraft, Arma, Terraria, Starbase) and Roblox (Luau) game systems
 
