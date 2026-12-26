@@ -1,13 +1,21 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=180&section=header&text=SolidoAlpha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Automation%20%E2%80%A2%20Infrastructure&descAlignY=62&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=180&section=header&text=SolidoAlpha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20of%20Ottas%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Infrastructure&descAlignY=62&descSize=16" width="100%" />
 </p>
 
 <p align="center">
+  <a href="https://ottas.se"><img src="https://img.shields.io/badge/Ottas-ottas.se-f59e0b?style=for-the-badge&logo=rocket&logoColor=white" /></a>
   <a href="https://alphas.se"><img src="https://img.shields.io/badge/Website-alphas.se-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:solido@alphas.se"><img src="https://img.shields.io/badge/Contact-solido%40alphas.se-0f172a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=SolidoAlpha&label=Profile%20Views&color=2563eb&style=for-the-badge" />
 </p>
+
+---
+
+### Founder & Owner — **Ottas**
+
+- **[Ottas (`ottas.se`)](https://ottas.se) — Autonomous Nordic B2B Intelligence & SaaS Platform:** Real-time monitoring of official Nordic corporate registries (Bolagsverket, PoIT, CVR, Brønnøysundregistrene, Virre/YTJ) with automated data enrichment, filtering, Stripe subscriptions, email/Excel pipelines, and Discord/webhook delivery.
+- **[Ottas Börs (`bors.ottas.se`)](https://bors.ottas.se) — Global Market Intelligence & Quant Engine:** Combines a **Rust (Axum)** web interface, **Python 3.12** backtesting & quantitative analytics (*Alpha Lab*), and a **100% local multi-agent AI swarm (Ollama)** tracking 47+ global instruments.
 
 ---
 
@@ -17,7 +25,7 @@ I build **custom software, automation systems, AI tooling, and scalable infrastr
 
 - **Full-Stack, Desktop & Mobile:** Web, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo, Rust & Go
 - **Windows & Enterprise IT:** Custom C# (.NET / WPF / WinForms) and PowerShell tooling for Windows Server, Active Directory, Citrix, Novell & operations
-- **AI, Media & Automation:** Local AI assistants (Ollama / RAG), speech-to-text (Whisper), computer vision (OpenCV), Python data & medical DICOM pipelines, Playwright browser automation, Discord bots/Embedded Apps & Stripe integrations
+- **AI, Media & Automation:** Local AI assistants & multi-agent swarms (Ollama / RAG), speech-to-text (Whisper), computer vision (OpenCV), Python data & medical DICOM pipelines, Playwright browser automation, Discord bots/Embedded Apps & Stripe integrations
 - **Infrastructure & DevOps:** Linux servers, Docker, VMware & Proxmox virtualization, Caddy / Nginx reverse proxies, DNS, ZFS storage, and security hardening
 - **Game Servers & Real-Time Systems:** Real-time WebSocket backends (Socket.IO), dedicated multiplayer & tournament server hosting/automation (CS tournament servers, Minecraft, Arma, Terraria, Starbase) and Roblox (Luau) game systems
 
