@@ -50,8 +50,11 @@ I build **custom software, automation systems, AI tooling, and scalable infrastr
 ### GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SolidoAlpha&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SolidoAlpha&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=SolidoAlpha&theme=tokyonight&hide_border=true&background=0d1117" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SolidoAlpha&theme=tokyonight" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SolidoAlpha&theme=tokyonight" />
 </p>
 
 ---
