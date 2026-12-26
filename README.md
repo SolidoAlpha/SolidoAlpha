@@ -14,7 +14,7 @@
 
 ### Founder & Owner — **Ottas**
 
-- **[Ottas (`ottas.se`)](https://ottas.se) — Autonomous Swedish B2B Intelligence & SaaS Platform:** Real-time monitoring of official Swedish corporate registries (Bolagsverket, PoIT) with automated data enrichment, filtering, Stripe subscriptions, email/Excel pipelines, and Discord/webhook delivery.
+- **[Ottas (`ottas.se`)](https://ottas.se) — Autonomous Swedish B2B Intelligence & SaaS Platform:** Real-time monitoring of official Swedish corporate registries (Bolagsverket, PoIT) with automated data enrichment, filtering, Stripe subscriptions, email/Excel pipelines, and webhook delivery.
 
 ---
 
