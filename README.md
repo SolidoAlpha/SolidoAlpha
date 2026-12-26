@@ -57,7 +57,7 @@
 - **Windows & Enterprise IT:** Custom C# (.NET 8 WPF / WinForms), PowerShell, AutoIt & Batch tooling for Windows Server, Active Directory, PDQ Deploy, Citrix, Novell, remote support & display/10-bit calibration
 - **AI, Media & Automation:** Local AI assistants & multi-agent swarms (Ollama / RAG with RBAC & audit logging), Google Gemini API, Whisper speech-to-text, OpenCV computer vision, FFmpeg audio/media pipelines, medical DICOM tooling, Playwright/Puppeteer automation & Stripe integrations
 - **Security, Auth & APIs:** OAuth2 / Passport.js, session security, Helmet, rate-limiting, REST & WebSocket backends (Socket.IO)
-- **Infrastructure & DevOps:** Linux servers, Docker, VMware & Proxmox virtualization, Caddy / Nginx reverse proxies, DNS, ZFS storage, and security hardening
+- **Infrastructure & DevOps:** Cloud VPS & bare-metal Linux servers, Docker, VMware & Proxmox virtualization, **Tailscale / WireGuard VPN**, Caddy / Nginx reverse proxies, AdGuard DNS, ZFS storage, Uptime Kuma monitoring & security hardening
 - **Game Servers & Interactive Systems:** Discord Embedded Apps & voice/bot ecosystems (`AlphaGamingDev`), procedural RPG engines, dedicated multiplayer & tournament server hosting/automation (CS tournament servers, Minecraft, Arma, Terraria, Starbase) and Roblox (Luau) game systems
 
 ---
