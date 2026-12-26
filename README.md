@@ -15,11 +15,11 @@
 
 I build **custom software, automation systems, AI tooling, and scalable infrastructure** — from architecture and rapid prototyping to production deployment. Focused on reliability, security, and clean user experiences.
 
-- **Full-Stack, Desktop & Mobile:** Web, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo & Rust
+- **Full-Stack, Desktop & Mobile:** Web, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo, Rust & Go
 - **Windows & Enterprise IT:** Custom C# (.NET / WPF / WinForms) and PowerShell tooling for Windows Server, Active Directory, Citrix, Novell & operations
-- **AI, Automation & Bots:** Local AI assistants (Ollama / RAG), Python data & DICOM pipelines, Discord bots, and API integrations
-- **Infrastructure & DevOps:** Linux servers, Docker, **VMware** & Proxmox virtualization, Caddy / Nginx reverse proxies, DNS, ZFS storage, and security hardening
-- **Game Servers & Real-Time Systems:** Dedicated multiplayer & tournament server hosting/automation (CS tournament servers, Minecraft, Arma, Terraria, Starbase) and Roblox (Luau) game systems
+- **AI, Media & Automation:** Local AI assistants (Ollama / RAG), speech-to-text (Whisper), computer vision (OpenCV), Python data & medical DICOM pipelines, Playwright browser automation, Discord bots/Embedded Apps & Stripe integrations
+- **Infrastructure & DevOps:** Linux servers, Docker, VMware & Proxmox virtualization, Caddy / Nginx reverse proxies, DNS, ZFS storage, and security hardening
+- **Game Servers & Real-Time Systems:** Real-time WebSocket backends (Socket.IO), dedicated multiplayer & tournament server hosting/automation (CS tournament servers, Minecraft, Arma, Terraria, Starbase) and Roblox (Luau) game systems
 
 ---
 
@@ -27,17 +27,17 @@ I build **custom software, automation systems, AI tooling, and scalable infrastr
 
 **Languages & Runtimes**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,cs,dotnet,rust,lua,powershell,bash" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,cs,dotnet,rust,go,lua,powershell,bash" />
 </p>
 
-**Frontend, Desktop & Mobile**
+**Frontend, Desktop & Testing**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,electron,tailwind,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,electron,tailwind,html,css,vitest" />
 </p>
 
-**Backend, Databases & AI**
+**Backend, AI, Data & Bots**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=express,prisma,sqlite,postgres,redis,discordjs" />
+  <img src="https://skillicons.dev/icons?i=express,fastapi,django,prisma,sqlite,postgres,redis,opencv,discordjs" />
 </p>
 
 **Infrastructure, DevOps & Tooling**
