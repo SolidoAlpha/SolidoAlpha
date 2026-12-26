@@ -22,7 +22,7 @@
 | Area | What I Deliver |
 | :--- | :--- |
 | **Custom SaaS & Full-Stack Apps** | End-to-end web, desktop & mobile systems (TypeScript, React, Next.js, Electron, Expo, Rust, Go) with Stripe billing & dashboards |
-| **Local AI & Data Pipelines** | Private RAG assistants (Ollama), Whisper speech-to-text, OpenCV computer vision, RBAC document search & medical DICOM tooling |
+| **Local AI & Data Pipelines** | Private RAG assistants (Ollama), Google Gemini API, Whisper speech-to-text, OpenCV vision, RBAC document search & medical DICOM tooling |
 | **Windows & Enterprise IT Automation** | Custom C# (.NET 8 WPF / WinForms) & PowerShell tooling for Active Directory, PDQ Deploy, Citrix, Novell & remote support |
 | **Infrastructure & DevOps** | Linux/Docker stacks, VMware & Proxmox virtualization, Caddy/Nginx reverse proxies, ZFS storage & security hardening |
 
@@ -30,15 +30,30 @@
 
 ---
 
-### Featured Open-Source Tools
+### Production Architecture Blueprint
 
-- **[AlphaPulse](https://github.com/SolidoAlpha/AlphaPulse)** — Zero-dependency Python CLI watchdog for local Ollama AI nodes & self-hosted HTTP services.
-- **[OllamaVault](https://github.com/SolidoAlpha/OllamaVault)** — Offline, privacy-first local RAG & Markdown/text Q&A CLI powered by Ollama.
-- **[WinPulse](https://github.com/SolidoAlpha/WinPulse)** — Fast PowerShell toolkit for Windows network, DNS & system health diagnostics.
+```mermaid
+flowchart LR
+    UI["Web / Desktop / Mobile<br/>(React, Next.js, Electron, Expo)"] --> PROXY["Reverse Proxy & TLS<br/>(Caddy / Nginx + DNS)"]
+    PROXY --> API["Backend & Auth<br/>(Node.js, FastAPI, Rust, OAuth2)"]
+    API --> AI["AI & Automation<br/>(Ollama RAG, Gemini, Whisper, OpenCV)"]
+    API --> DATA["Storage & Queues<br/>(PostgreSQL, SQLite, Redis, ZFS)"]
+    INFRA["Infra & Monitoring<br/>(Docker, Linux, Proxmox, VMware)"] -.-> API
+```
 
 ---
 
-### About Me
+### Featured Open-Source Tools
+
+| Tool | Description | Status |
+| :--- | :--- | :--- |
+| **[AlphaPulse](https://github.com/SolidoAlpha/AlphaPulse)** | Zero-dependency Python CLI watchdog for local Ollama AI nodes & HTTP services | [![CI](https://github.com/SolidoAlpha/AlphaPulse/actions/workflows/ci.yml/badge.svg)](https://github.com/SolidoAlpha/AlphaPulse/actions/workflows/ci.yml) |
+| **[OllamaVault](https://github.com/SolidoAlpha/OllamaVault)** | Offline, privacy-first local RAG & Markdown/text Q&A CLI powered by Ollama | [![CI](https://github.com/SolidoAlpha/OllamaVault/actions/workflows/ci.yml/badge.svg)](https://github.com/SolidoAlpha/OllamaVault/actions/workflows/ci.yml) |
+| **[WinPulse](https://github.com/SolidoAlpha/WinPulse)** | Fast PowerShell toolkit for Windows network, DNS & system health diagnostics | [![CI](https://github.com/SolidoAlpha/WinPulse/actions/workflows/ci.yml/badge.svg)](https://github.com/SolidoAlpha/WinPulse/actions/workflows/ci.yml) |
+
+---
+
+### Core Capabilities
 
 - **Full-Stack, Desktop & Mobile:** Web, digital signage/planning panels, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo (React Native), Framer Motion, Rust & Go
 - **Windows & Enterprise IT:** Custom C# (.NET 8 WPF / WinForms), PowerShell, AutoIt & Batch tooling for Windows Server, Active Directory, PDQ Deploy, Citrix, Novell, remote support & display/10-bit calibration
