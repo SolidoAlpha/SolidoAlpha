@@ -5,8 +5,7 @@
 
 <p align="center">
   <a href="https://ottas.se"><img src="https://img.shields.io/badge/Ottas-ottas.se-f59e0b?style=for-the-badge&logo=rocket&logoColor=white" /></a>
-  <a href="https://alphas.se"><img src="https://img.shields.io/badge/Website-alphas.se-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:solido@alphas.se"><img src="https://img.shields.io/badge/Contact-solido%40alphas.se-0f172a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:david@ottas.se"><img src="https://img.shields.io/badge/Contact-david%40ottas.se-2563eb?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=SolidoAlpha&label=Profile%20Views&color=2563eb&style=for-the-badge" />
 </p>
 
@@ -27,7 +26,7 @@
 | **Windows & Enterprise IT Automation** | Custom C# (.NET 8 WPF / WinForms) & PowerShell tooling for Active Directory, PDQ Deploy, Citrix, Novell & remote support |
 | **Infrastructure & DevOps** | Linux/Docker stacks, VMware & Proxmox virtualization, Caddy/Nginx reverse proxies, ZFS storage & security hardening |
 
-> *Interested in working together? Reach out at **[solido@alphas.se](mailto:solido@alphas.se)** or visit **[alphas.se](https://alphas.se)**.*
+> *Interested in working together? Reach out at **[david@ottas.se](mailto:david@ottas.se)** or visit **[ottas.se](https://ottas.se)**.*
 
 ---
 
@@ -81,4 +80,4 @@
 
 ---
 
-> *All client work and production systems are hosted in private repositories. Reach out at [solido@alphas.se](mailto:solido@alphas.se) for architecture reviews, demos, or inquiries.*
+> *All client work and production systems are hosted in private repositories. Reach out at [david@ottas.se](mailto:david@ottas.se) for architecture reviews, demos, or inquiries.*
