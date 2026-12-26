@@ -18,9 +18,28 @@
 
 ---
 
-### About Me
+### Services / How I Can Help
 
-I build **custom software, automation systems, AI tooling, and scalable infrastructure** — from architecture and rapid prototyping to production deployment. Focused on reliability, security, and clean user experiences.
+| Area | What I Deliver |
+| :--- | :--- |
+| **Custom SaaS & Full-Stack Apps** | End-to-end web, desktop & mobile systems (TypeScript, React, Next.js, Electron, Expo, Rust, Go) with Stripe billing & dashboards |
+| **Local AI & Data Pipelines** | Private RAG assistants (Ollama), Whisper speech-to-text, OpenCV computer vision, RBAC document search & medical DICOM tooling |
+| **Windows & Enterprise IT Automation** | Custom C# (.NET 8 WPF / WinForms) & PowerShell tooling for Active Directory, PDQ Deploy, Citrix, Novell & remote support |
+| **Infrastructure & DevOps** | Linux/Docker stacks, VMware & Proxmox virtualization, Caddy/Nginx reverse proxies, ZFS storage & security hardening |
+
+> *Interested in working together? Reach out at **[solido@alphas.se](mailto:solido@alphas.se)** or visit **[alphas.se](https://alphas.se)**.*
+
+---
+
+### Featured Open-Source Tools
+
+- **[AlphaPulse](https://github.com/SolidoAlpha/AlphaPulse)** — Zero-dependency Python CLI watchdog for local Ollama AI nodes & self-hosted HTTP services.
+- **[OllamaVault](https://github.com/SolidoAlpha/OllamaVault)** — Offline, privacy-first local RAG & Markdown/text Q&A CLI powered by Ollama.
+- **[WinPulse](https://github.com/SolidoAlpha/WinPulse)** — Fast PowerShell toolkit for Windows network, DNS & system health diagnostics.
+
+---
+
+### About Me
 
 - **Full-Stack, Desktop & Mobile:** Web, digital signage/planning panels, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo (React Native), Rust & Go
 - **Windows & Enterprise IT:** Custom C# (.NET 8 WPF / WinForms), PowerShell, AutoIt & Batch tooling for Windows Server, Active Directory, PDQ Deploy, Citrix, Novell, remote support & display/10-bit calibration
