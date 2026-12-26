@@ -15,17 +15,34 @@
 
 I build **custom software, automation systems, AI tooling, and scalable infrastructure** — from architecture and rapid prototyping to production deployment. Focused on reliability, security, and clean user experiences.
 
-- **Full-Stack & Apps:** Modern web, desktop, and mobile applications with TypeScript, React, Next.js, Electron, Expo & Rust
-- **Windows & Enterprise Tooling:** Custom C# (.NET / WPF) and PowerShell automation for system administration & operations
-- **AI, Automation & Bots:** Local AI assistants, Python data pipelines, Discord bots, and custom API integrations
-- **Infrastructure & DevOps:** Linux servers, Docker, reverse proxies, DNS, storage systems, and security hardening
+- **Full-Stack, Desktop & Mobile:** Web, desktop, and mobile apps built with TypeScript, React, Next.js, Vite, Electron, Expo & Rust
+- **Windows & Enterprise Tooling:** Custom C# (.NET / WPF / WinForms) and PowerShell automation for AD, system administration & operations
+- **AI, Automation & Bots:** Local AI assistants (Ollama / RAG), Python data & DICOM pipelines, Discord bots, and API integrations
+- **Infrastructure & DevOps:** Linux servers, Docker, Caddy / Nginx reverse proxies, DNS, ZFS storage, and security hardening
+- **Game & Real-Time Systems:** Roblox (Luau) game systems, custom servers, and real-time dashboards
 
 ---
 
 ### Tech Stack
 
+**Languages & Runtimes**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,cs,dotnet,rust,powershell,docker,linux,sqlite,postgres,git,github&perline=8" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,cs,dotnet,rust,lua,powershell,bash" />
+</p>
+
+**Frontend, Desktop & Mobile**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,electron,tailwind,html,css" />
+</p>
+
+**Backend, Databases & AI**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=express,prisma,sqlite,postgres,redis,discordjs" />
+</p>
+
+**Infrastructure, DevOps & Tooling**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,nginx,git,github,vscode,visualstudio" />
 </p>
 
 ---
